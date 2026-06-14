@@ -1,0 +1,5 @@
+.DS_Store
+
+# Per-user Claude Code permission overrides
+.claude/settings.local.json
+**/.claude/settings.local.json
