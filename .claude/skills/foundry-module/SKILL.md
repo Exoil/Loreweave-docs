@@ -43,7 +43,7 @@ overwriting. A re-scaffold should be deliberate, not accidental.
    ```json
    {
      "id": "$ARGUMENTS",
-     "title": "RpgAssistant",
+     "title": "LoreWeave",
      "description": "Track tabletop RPG characters and their relationships inside Foundry VTT.",
      "version": "0.1.0",
      "compatibility": {
@@ -52,7 +52,7 @@ overwriting. A re-scaffold should be deliberate, not accidental.
        "maximum": "14"
      },
      "authors": [
-       { "name": "RpgAssistant", "url": "" }
+       { "name": "LoreWeave", "url": "" }
      ],
      "esmodules": ["dist/main.js"],
      "styles": ["dist/style.css"],
@@ -136,7 +136,7 @@ overwriting. A re-scaffold should be deliberate, not accidental.
    ```json
    {
      "$ARGUMENTS.settings.apiBaseUrl.name": "Backend API base URL",
-     "$ARGUMENTS.settings.apiBaseUrl.hint": "URL the module uses to reach the RpgAssistant backend API."
+     "$ARGUMENTS.settings.apiBaseUrl.hint": "URL the module uses to reach the LoreWeave backend API."
    }
    ```
 

@@ -1,12 +1,12 @@
 ---
 name: adr
-description: Scaffold and maintain Architecture Decision Records (ADRs) for the RpgAssistant project under `docs/adr/`. Use when the user is making a non-trivial architectural choice (new dependency, cross-cutting pattern change, reversal of an earlier ADR). Each ADR follows the project template — a short Context paragraph, a Decision table (chosen technology + why), an Options-considered table (alternatives + verdict), and Consequences. Invoke as `/adr <kebab-title>` to create a new numbered record.
+description: Scaffold and maintain Architecture Decision Records (ADRs) for the LoreWeave project under `docs/adr/`. Use when the user is making a non-trivial architectural choice (new dependency, cross-cutting pattern change, reversal of an earlier ADR). Each ADR follows the project template — a short Context paragraph, a Decision table (chosen technology + why), an Options-considered table (alternatives + verdict), and Consequences. Invoke as `/adr <kebab-title>` to create a new numbered record.
 argument-hint: <kebab-title>
 ---
 
-# ADR — RpgAssistant
+# ADR — LoreWeave
 
-Scaffold a new Architecture Decision Record for the RpgAssistant project.
+Scaffold a new Architecture Decision Record for the LoreWeave project.
 ADRs live at `docs/adr/`. The template is at `docs/adr/0000-template.md` and
 the directory conventions are documented in `docs/adr/README.md`.
 

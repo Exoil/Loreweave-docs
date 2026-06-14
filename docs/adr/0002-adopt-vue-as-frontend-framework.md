@@ -7,7 +7,7 @@
 
 ## Context
 
-RpgAssistant needs a SPA to let game-masters browse characters and
+LoreWeave needs a SPA to let game-masters browse characters and
 visualize the relationship graph between them. The graph view is the
 centerpiece of the UI and depends on a ready-made network-visualization
 library rather than a bespoke implementation. The author is the sole

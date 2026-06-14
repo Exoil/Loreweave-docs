@@ -7,7 +7,7 @@
 
 ## Context
 
-The core domain of RpgAssistant is *characters and the relationships between
+The core domain of LoreWeave is *characters and the relationships between
 them*. The main read workload is traversal-style queries — "who does this
 character know", "find a path between two characters", "page through
 characters that share a relation type" — rather than tabular aggregation. The

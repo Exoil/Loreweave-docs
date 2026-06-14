@@ -1,38 +1,38 @@
-# CLAUDE.md — RpgAssistant project overview
+# CLAUDE.md — LoreWeave project overview
 
-This is the top-level guide for the **RpgAssistant** monorepo. Component-specific
+This is the top-level guide for the **LoreWeave** monorepo. Component-specific
 rules live in nested `CLAUDE.md` files — see the layout below.
 
 ## Context
 
-**RpgAssistant** helps tabletop RPG game-masters track characters and the
+**LoreWeave** helps tabletop RPG game-masters track characters and the
 relationships between them. This repository contains the backend API and the
 docker-compose stack. The Foundry VTT UI lives in a **separate repository**:
 [Exoil/Loreweave-plugin](https://github.com/Exoil/Loreweave-plugin) — folder
-`LoreweaveUi/`, sibling to `RpgAssistantProject/` on local disk.
+`LoreweaveUi/`, sibling to `LoreWeaveProject/` on local disk.
 
 A centralized `schemas/` directory at this repo's root is the design source of
 truth for both projects.
 
 ## Repository layout
 
-The repo root is `RpgAssistantProject/`. `schemas/` sits at the root, **above**
+The repo root is `LoreWeaveProject/`. `schemas/` sits at the root, **above**
 `backend/`, so both this repo and the sibling Loreweave UI repo reference the
 same design source of truth.
 
 ```
 Projects/
-├── RpgAssistantProject/         <- this repo (backend + stack)
+├── LoreWeaveProject/         <- this repo (backend + stack)
 │   ├── schemas/                 <- design schemas (see "Schemas" below)
 │   │   ├── components/          <- *.drawio
 │   │   └── sequences/           <- *.md (mermaid)
-│   └── RpgAssistant/
+│   └── LoreWeave/
 │       ├── CLAUDE.md            <- this file: project overview + schema pointers
 │       ├── docs/
 │       │   └── adr/             <- Architecture Decision Records (see "ADRs" below)
 │       ├── backend/             <- ASP.NET Core 10 Web API (C#, Neo4j)
 │       │   ├── CLAUDE.md        <- general backend coding rules
-│       │   ├── src/RpgAssistant.Application/CLAUDE.md
+│       │   ├── src/LoreWeave.Application/CLAUDE.md
 │       │   │                    <- Application-layer CQRS patterns
 │       │   └── test/CLAUDE.md   <- backend test rules
 │       └── gateway/             <- Nginx reverse proxy in front of API
@@ -46,10 +46,10 @@ sits from the file you are editing, the lower its priority.
 
 | Component | Path | Stack |
 |-----------|------|-------|
-| API | `backend/src/RpgAssistant.Api` | ASP.NET Core 10 minimal API |
-| Application | `backend/src/RpgAssistant.Application` | CQRS via MessagePipe |
-| Domain | `backend/src/RpgAssistant.Domain` | Entities, repository contracts |
-| Infrastructure | `backend/src/RpgAssistant.Infrastructure` | Neo4j driver + transactions |
+| API | `backend/src/LoreWeave.Api` | ASP.NET Core 10 minimal API |
+| Application | `backend/src/LoreWeave.Application` | CQRS via MessagePipe |
+| Domain | `backend/src/LoreWeave.Domain` | Entities, repository contracts |
+| Infrastructure | `backend/src/LoreWeave.Infrastructure` | Neo4j driver + transactions |
 | Foundry module (separate repo) | `../../LoreweaveUi/` | Vue 3, vue-router, axios, v-network-graph |
 | Gateway | `gateway` | Nginx reverse proxy |
 | Database | (container) | Neo4j 5 (bolt port `17687` on local compose) |
@@ -64,7 +64,7 @@ changes.
 - All schemas are **drawio** (`.drawio`) **except sequence schemas**.
 - **Sequence schemas are mermaid** in markdown files (`.md`).
 
-**Locations** — relative to this file (`RpgAssistant/CLAUDE.md`), schemas live
+**Locations** — relative to this file (`LoreWeave/CLAUDE.md`), schemas live
 at `../schemas/`.
 
 | Kind | Directory (from this file) | Format |

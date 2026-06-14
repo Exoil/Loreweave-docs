@@ -1,13 +1,13 @@
 # Loreweave Docs
 
 Documentation, design schemas, and Claude Code rules for the Loreweave /
-RpgAssistant project.
+LoreWeave project.
 
 The code lives in two sibling repositories:
 
 | Repo | Contents |
 |------|----------|
-| [Exoil/RpgAssistant](https://github.com/Exoil) — backend | ASP.NET Core 10 API, Neo4j, gateway, docker-compose |
+| [Exoil/LoreWeave](https://github.com/Exoil) — backend | ASP.NET Core 10 API, Neo4j, gateway, docker-compose |
 | [Exoil/Loreweave-plugin](https://github.com/Exoil/Loreweave-plugin) — UI | Vue 3 + Vite Foundry VTT module |
 
 This repo holds **only documentation and rules** — no application code.
@@ -27,7 +27,7 @@ still read sensibly.
 ├── backend/
 │   ├── CLAUDE.md                            <- backend coding rules
 │   ├── test/CLAUDE.md                       <- backend test rules
-│   ├── src/RpgAssistant.Application/CLAUDE.md
+│   ├── src/LoreWeave.Application/CLAUDE.md
 │   └── .claude/
 │       ├── rules/                           <- backend path-scoped rules
 │       ├── settings.json                    <- shared Claude settings
@@ -47,7 +47,7 @@ either:
 
 - Read them manually while editing code, or
 - Symlink the relevant directories back into the code repo (e.g.
-  `ln -s ../Loreweave-docs/.claude /path/to/RpgAssistant/.claude`).
+  `ln -s ../Loreweave-docs/.claude /path/to/LoreWeave/.claude`).
 
 ## Schemas
 
